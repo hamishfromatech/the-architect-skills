@@ -274,3 +274,77 @@ builder = VideoBuilder(config)
 builder.build()
 builder.save()
 ```
+
+## Example 15: Fast Slideshow with FFmpeg
+
+```python
+from scripts.ffmpeg_processor import create_slideshow
+
+create_slideshow(
+    ["photo1.jpg", "photo2.jpg", "photo3.jpg"],
+    "slideshow.mp4",
+    duration_per_image=3.0,
+    fps=24,
+    resolution=(1920, 1080),
+)
+```
+
+## Example 16: Concatenate Videos with FFmpeg
+
+```python
+from scripts.ffmpeg_processor import concat_videos
+
+concat_videos(["part1.mp4", "part2.mp4", "part3.mp4"], "combined.mp4")
+```
+
+## Example 17: Trim a Video with FFmpeg
+
+```python
+from scripts.ffmpeg_processor import trim_video
+
+# Extract seconds 10 to 30
+trim_video("long_video.mp4", "trimmed.mp4", start=10.0, end=30.0)
+```
+
+## Example 18: Add Background Music with FFmpeg
+
+```python
+from scripts.ffmpeg_processor import add_audio_to_video
+
+add_audio_to_video(
+    "video.mp4",
+    "background.mp3",
+    "with_music.mp4",
+    loop_audio=True,
+)
+```
+
+## Example 19: Extract Video Metadata with FFmpeg
+
+```python
+from scripts.ffmpeg_processor import get_video_info
+
+info = get_video_info("input.mp4")
+print(f"Duration: {info.duration}")
+print(f"Resolution: {info.width}x{info.height}")
+print(f"FPS: {info.fps}")
+print(f"Video codec: {info.codec}")
+print(f"Audio codec: {info.audio_codec}")
+```
+
+## Example 20: Create a Title Card with FFmpeg
+
+```python
+from scripts.ffmpeg_processor import create_title_card
+
+create_title_card(
+    output_path="title.mp4",
+    title="Quarterly Report",
+    duration=5.0,
+    fps=24,
+    resolution=(1920, 1080),
+    bg_color="#1e1e3c",
+    text_color="white",
+    font_size=80,
+)
+```

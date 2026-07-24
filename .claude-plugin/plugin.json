@@ -1,0 +1,30 @@
+{
+  "name": "the-architect-skills",
+  "version": "1.3.0",
+  "description": "A modular skill-based system for business productivity and automation, including document, spreadsheet, PDF, video, and business operations skills.",
+  "author": {
+    "name": "The A-Tech Corporation PTY LTD",
+    "url": "https://theatechcorporation.com"
+  },
+  "homepage": "https://github.com/hamishfromatech/the-architect-skills",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hamishfromatech/the-architect-skills"
+  },
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "plugin",
+    "skills",
+    "business",
+    "productivity",
+    "documents",
+    "spreadsheets",
+    "pdf",
+    "video",
+    "automation"
+  ],
+  "commands": [
+    "./commands"
+  ]
+}

@@ -1,5 +1,9 @@
 # MoviePy Reference Guide
 
+## Overview
+
+This guide covers the MoviePy-based video workflows in `video_builder.py`. For fast, direct FFmpeg operations (trim, concat, slideshows, audio, metadata), see `ffmpeg_guide.md`.
+
 ## Installation
 
 ```bash
@@ -10,6 +14,8 @@ pip install moviepy
 - **Windows**: Download from ffmpeg.org and add to PATH
 - **macOS**: `brew install ffmpeg`
 - **Linux**: `sudo apt install ffmpeg`
+
+The direct FFmpeg processor (`ffmpeg_processor.py`) requires FFmpeg but not MoviePy.
 
 ## Core Classes
 

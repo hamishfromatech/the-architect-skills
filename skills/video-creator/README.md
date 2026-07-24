@@ -67,6 +67,20 @@ result = CompositeVideoClip([video, text])
 result.write_videofile("output.mp4", fps=24)
 ```
 
+### Direct FFmpeg Slideshow
+
+```python
+from scripts.ffmpeg_processor import create_slideshow
+
+create_slideshow(
+    ["img1.jpg", "img2.jpg", "img3.jpg"],
+    "slideshow.mp4",
+    duration_per_image=3.0,
+    fps=24,
+    resolution=(1920, 1080),
+)
+```
+
 ## Examples
 
 See [examples/video_examples.md](examples/video_examples.md) for complete examples including:
@@ -79,22 +93,31 @@ See [examples/video_examples.md](examples/video_examples.md) for complete exampl
 
 ## Python Scripts
 
-- `video_builder.py` - Build videos from structured specifications
+- `video_builder.py` - Build videos from structured specifications using MoviePy
+- `ffmpeg_processor.py` - Fast, direct FFmpeg operations via subprocess
 
 ## References
 
-See [references/moviepy_guide.md](references/moviepy_guide.md) for the complete API reference.
+- [references/moviepy_guide.md](references/moviepy_guide.md) - MoviePy API reference
+- [references/ffmpeg_guide.md](references/ffmpeg_guide.md) - Direct FFmpeg operations reference
 
 ## Dependencies
+
+| Feature | Required Package / Tool | Install Command |
+|---------|------------------------|-----------------|
+| MoviePy workflows | `moviepy` | `pip install moviepy` |
+| Direct FFmpeg workflows | FFmpeg binary | See platform notes below |
 
 ```bash
 pip install moviepy
 ```
 
-**Note:** MoviePy requires FFmpeg:
+**Note:** MoviePy and the direct FFmpeg processor both require FFmpeg:
 - **Windows**: Download from ffmpeg.org and add to PATH
 - **macOS**: `brew install ffmpeg`
 - **Linux**: `sudo apt install ffmpeg`
+
+The FFmpeg processor also uses `ffprobe` (included with FFmpeg) for reading video metadata.
 
 ## License
 

@@ -18,6 +18,13 @@ Create and edit videos programmatically using MoviePy and FFmpeg.
 - Resize, crop, and trim videos
 - Generate slideshows from images
 - Export to various formats (MP4, GIF, etc.)
+- Run fast, direct FFmpeg operations (trim, concat, slideshows, audio, metadata)
+
+## Dependencies
+
+- `moviepy` is required for the MoviePy-based workflow (`pip install moviepy`).
+- FFmpeg is required for both MoviePy and the direct `ffmpeg_processor.py` script.
+- `ffprobe` (included with FFmpeg) is required for reading video metadata.
 
 ## Process
 
@@ -204,7 +211,8 @@ slow = clip.with_speed_scaled(0.5)
 ## Python Scripts
 
 The `scripts/` directory contains:
-- `video_builder.py` - Build videos from structured data
+- `video_builder.py` - Build videos from structured data using MoviePy
+- `ffmpeg_processor.py` - Fast, direct FFmpeg operations via subprocess
 - `slideshow_maker.py` - Create slideshows from images
 - `title_generator.py` - Generate title cards and overlays
 - `audio_mixer.py` - Mix and manage audio tracks
