@@ -11,7 +11,7 @@
     "type": "git",
     "url": "https://github.com/hamishfromatech/the-architect-skills"
   },
-  "license": "MIT",
+  "license": "LicenseRef-MITNC-1.0",
   "keywords": [
     "claude-code",
     "plugin",

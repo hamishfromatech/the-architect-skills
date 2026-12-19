@@ -511,7 +511,7 @@ else:
 
 ## About
 
-This repository is **open source** and contains the skill definitions, scripts, and documentation for The Architect. The skills are freely available for use, modification, and distribution under the MIT License.
+This repository is **open source** and contains the skill definitions, scripts, and documentation for The Architect. The skills are freely available for use, modification, and distribution under the MIT + No Claude License (MITNC-1.0).
 
 **Note:** The Architect application itself is proprietary software and is not open source. The app will be available soon. For updates and announcements, visit [The A-Tech Corporation](https://theatechcorporation.com).
 
@@ -523,7 +523,12 @@ Maintained and managed by [The A-Tech Corporation PTY LTD](https://theatechcorpo
 
 ## License
 
-MIT License - See LICENSE file for details.
+Dual-licensed by The A-Tech Corporation PTY LTD:
+
+- **MIT + No Claude License (MITNC-1.0)** — free for individuals, solo founders, and businesses with less than USD $10M in total annual revenue. MIT-style permissive terms for everyone except **Anthropic, PBC** and its affiliates, who receive no license or rights of any kind — including no training, evaluation, or distillation. See [MITNC-1.0](https://github.com/the-shop/mitnc).
+- **The A-Tech Corporation License** required for organizations with USD $10M or more in annual revenue deploying The Architect Skills across departments and users. Contact [The A-Tech Corporation](https://theatechcorporation.com).
+
+See [LICENSE](LICENSE) for full terms.
 
 ## Version History
 
